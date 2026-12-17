@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "exportDate": "2026-12-17T12:49:37.502Z",
+  "exportDate": "2026-12-17T12:50:24.486Z",
   "dailyLog": [
     {
       "date": "2026-03-05",
@@ -1558,6 +1558,22 @@
       "migraineContext": "a letto",
       "migraineLato": "sinistra",
       "migraineIntensita": 5,
+      "alcohol": "No",
+      "alcoholDay": false,
+      "alcoholTypes": null,
+      "notes": null
+    },
+    {
+      "date": "2026-12-12",
+      "bp": null,
+      "kg": null,
+      "sleepHours": null,
+      "sleepQuality": null,
+      "migraine": true,
+      "migraineTime": "16:50",
+      "migraineContext": null,
+      "migraineLato": "destra",
+      "migraineIntensita": 6,
       "alcohol": "No",
       "alcoholDay": false,
       "alcoholTypes": null,
